@@ -1,0 +1,6 @@
+{
+  "name": "AutoTriage AI",
+  "description": "AI Vehicle Troubleshooting Assistant using a bounded single-pass acyclic workflow with real web search research and execution trace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
